@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Diego Alejandro Olalla · Resume</title>
+<!-- Source of assets/cv.pdf. To build the PDF again:
+"/Applications/Brave Browser.app/Contents/MacOS/Brave Browser" --headless --no-pdf-header-footer --print-to-pdf=assets/cv.pdf cv/resume.html -->
+<style>
+  @page { size: A4; margin: 16mm 17mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Times New Roman", Times, Georgia, serif; font-size: 10.8pt; line-height: 1.35; color: #000; }
+  header { text-align: center; margin-bottom: 8pt; }
+  h1 { font-size: 24pt; font-weight: normal; font-variant: small-caps; letter-spacing: 0.5pt; margin: 0 0 3pt; }
+  .contact { font-size: 10pt; }
+  .contact a { color: #000; }
+  .contact span + span::before { content: " | "; }
+  h2 { font-size: 12pt; font-weight: normal; font-variant: small-caps; letter-spacing: 0.4pt; margin: 12pt 0 5pt; padding-bottom: 1pt; border-bottom: 0.8pt solid #000; }
+  .item { margin-bottom: 8pt; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
+  ul { margin: 3pt 0 0; padding-left: 16pt; }
+  li { margin-bottom: 2pt; }
+  p { margin: 0 0 3pt; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Diego Alejandro Olalla</h1>
+  <div class="contact">
+    <span><a href="mailto:diego.aleola@gmail.com">diego.aleola@gmail.com</a></span>
+    <span><a href="https://www.linkedin.com/in/diego-olalla">linkedin.com/in/diego-olalla</a></span>
+    <span><a href="https://github.com/Diarooll">github.com/Diarooll</a></span>
+    <span><a href="https://diego-olalla.vercel.app">diego-olalla.vercel.app</a></span>
+  </div>
+</header>
+
+<h2>Education</h2>
+<div class="item">
+  <div class="row"><b>FIAP</b><span>Rio de Janeiro, Brazil</span></div>
+  <div class="row"><i>Bachelor's in Software Engineering</i><span>Aug 2026 – Aug 2030 (expected)</span></div>
+</div>
+
+<h2>Projects</h2>
+<div class="item">
+  <div class="row"><span><b>Cash closing manager</b> | Python, FastAPI, SQLAlchemy, Pydantic, PostgreSQL</span><span>2026 – present</span></div>
+  <ul>
+    <li>Web app used by the staff and manager of a parking business to close the cash register at the end of each shift. It replaced closing reports sent by chat message with a photo of the receipt.</li>
+    <li>Employees enter the shift totals and attach the receipt photo. The manager sees daily and monthly summaries, gets an alert when the cash doesn't match, and exports to spreadsheet or PDF.</li>
+    <li>In production with real users. I maintain it continuously and keep adding improvements.</li>
+    <li>Database migrations with Alembic, tests with pytest and CI with GitHub Actions.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><span><b>ALERA</b> | Python, PostgreSQL</span><span>FIAP Challenge 2026</span></div>
+  <ul>
+    <li>Street-level flood and landslide alerts for residents of Juiz de Fora (MG). Group project of 4 people.</li>
+    <li>Responsible for the back-end: risk areas, alerts and user login. Also worked on the front-end and on verifying the system.</li>
+  </ul>
+</div>
+
+<h2>Technologies</h2>
+<p>Python, FastAPI, SQLAlchemy, Pydantic, RESTful APIs, PostgreSQL, Docker, Git, GitHub, GitHub Actions (CI/CD), Claude Code</p>
+
+<h2>Languages</h2>
+<p>Portuguese (native), English (intermediate)</p>
+</body>
+</html>

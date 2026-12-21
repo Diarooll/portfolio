@@ -54,3 +54,9 @@ node_modules/
 # ----- Arquivos internos de trabalho -----
 # Contrato usado pelos agentes HTML/CSS/JS durante o desenvolvimento
 CONTRACT.md
+
+# ----- Ferramentas locais -----
+.claude/
+
+# ----- Prints brutos (o site usa as versões em assets/img) -----
+assets/prints/
