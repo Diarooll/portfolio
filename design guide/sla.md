@@ -23,7 +23,7 @@ Referências de clima: paco.me, emilkowal.ski, shud.in, leerob.com. Servem de re
 
 ## Cor
 - Base neutra. Claro: fundo #FFFFFF, texto #1D1D1D, secundário #666666. Escuro: fundo #161616, texto #E8E8E8, secundário #9E9E9E.
-- Uma cor de destaque só: laranja queimado #D9480F (claro) e #FF8A4C (escuro), em links no hover, no "Having fun with technology.", no projeto aberto e no estado do projeto.
+- Uma cor de destaque só: laranja queimado #D9480F (claro) e #FF8A4C (escuro), em links no hover, em "Claude Code" na apresentação, no projeto aberto e no estado do projeto.
 - O tema começa igual ao do sistema e tem um botão para trocar; a troca se espalha em círculo a partir do botão.
 
 ## Movimento (20/12/2026: a bolinha e a tinta saíram; o site é simples, com bastante animação de interface)
@@ -36,7 +36,7 @@ Referências de clima: paco.me, emilkowal.ski, shud.in, leerob.com. Servem de re
 - Com movimento reduzido no sistema, tudo aparece pronto.
 
 ## Home (sem header tradicional e sem hero à esquerda)
-- Uma coluna central; o bloco do nome é o único momento centralizado.
+- Página larga (1040px). O bloco do nome fica centralizado; o resto ocupa a largura, com o texto corrido limitado a uma medida confortável.
 - Nome "Diego Olalla", abaixo "Rio de Janeiro".
 - Texto: "I study Software Engineering and build applications with AI tools like Claude Code."
 - Detalhe pessoal: "Having fun with technology."

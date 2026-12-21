@@ -21,13 +21,18 @@
 </head>
 <body>
 
+<div class="intro" aria-hidden="true">
+  <p class="intro-name" data-split>Diego Olalla</p>
+  <p class="intro-role">Software engineer</p>
+</div>
+
 <button class="theme" type="button" aria-label="Switch theme"><span class="theme-icon" aria-hidden="true"></span></button>
 
 <main class="stage">
 
   <section class="about" aria-label="About">
     <h1 class="name" data-split>Diego Olalla</h1>
-    <p class="place reveal">Software engineer in Rio de Janeiro</p>
+    <p class="place reveal"><span class="place-role">Software engineer</span> <span class="place-city">in Rio de Janeiro</span></p>
     <p class="statement reveal">I study Software Engineering and build applications with AI tools like <span class="accent">Claude Code</span>.</p>
     <p class="personal reveal">Having fun with technology.</p>
   </section>
@@ -91,16 +96,16 @@
   <section id="tools" class="tools" aria-labelledby="tools-title">
     <h2 id="tools-title" class="reveal">Tools</h2>
     <ul class="tool-grid">
-      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/fastapi.svg)"></span><span class="tool-name">FastAPI</span></li>
-      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/sqlalchemy.svg)"></span><span class="tool-name">SQLAlchemy</span></li>
-      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/pydantic.svg)"></span><span class="tool-name">Pydantic</span></li>
-      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/postgresql.svg)"></span><span class="tool-name">Postgres</span></li>
-      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/docker.svg)"></span><span class="tool-name">Docker</span></li>
-      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/git.svg)"></span><span class="tool-name">Git</span></li>
-      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/github.svg)"></span><span class="tool-name">GitHub</span></li>
-      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/githubactions.svg)"></span><span class="tool-name">CI/CD</span></li>
-      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/api.svg)"></span><span class="tool-name">RESTful APIs</span></li>
-      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/claude.svg)"></span><span class="tool-name">Claude Code</span></li>
+      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/fastapi.svg); --brand:#009688"></span><span class="tool-name">FastAPI</span></li>
+      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/sqlalchemy.svg); --brand:#D71F00"></span><span class="tool-name">SQLAlchemy</span></li>
+      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/pydantic.svg); --brand:#E92063"></span><span class="tool-name">Pydantic</span></li>
+      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/postgresql.svg); --brand:#4169E1"></span><span class="tool-name">Postgres</span></li>
+      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/docker.svg); --brand:#2496ED"></span><span class="tool-name">Docker</span></li>
+      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/git.svg); --brand:#F05032"></span><span class="tool-name">Git</span></li>
+      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/github.svg); --brand:var(--text)"></span><span class="tool-name">GitHub</span></li>
+      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/githubactions.svg); --brand:#2088FF"></span><span class="tool-name">CI/CD</span></li>
+      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/api.svg); --brand:#6BA539"></span><span class="tool-name">RESTful APIs</span></li>
+      <li class="tool reveal"><span class="logo" style="--icon:url(../assets/logos/claude.svg); --brand:#D97757"></span><span class="tool-name">Claude Code</span></li>
     </ul>
   </section>
 
